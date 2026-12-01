@@ -32,6 +32,8 @@ buildPythonApplication {
       git
       nix
     ]}"
+  ]
+  ++ lib.optionals (glibcLocales != null) [
     "--set"
     "LOCALE_ARCHIVE"
     "${glibcLocales}/lib/locale/locale-archive"
