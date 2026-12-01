@@ -141,7 +141,7 @@
             "url": "https://github.com/MCSeekeri/NUR"
         },
         "MH0386": {
-            "rev": "9452b2e6cf12d04f05a83afea890d316475ea414",
+            "rev": "6c42a2c8a2edc3919bcf3f77044c3d7ff65dde6b",
             "sha256": "0jf6z6zd92p8zgmmrxfrj4b916qbph0nfazh9hfkihqkbjm6f46z",
             "url": "https://github.com/MH0386/nurpkgs"
         },
@@ -270,6 +270,11 @@
             "sha256": "1v660phksmavd3iv7kbvnb7y5hmziyj9r30j3ypin7xa28174b03",
             "url": "https://github.com/adam01110/nur"
         },
+        "adda": {
+            "rev": "866abc3c764fdf66a7f8d9ee9d207e077d674bc5",
+            "sha256": "1bywr5cqjn9yffcyghs0058ddrrnn7ybwm9cccyqv3v5aq2c87al",
+            "url": "https://github.com/Adda0/nur-packages"
+        },
         "af-nur": {
             "rev": "457d6621ebf022be1a826296773986e1ff399cfa",
             "sha256": "0hdg7igv874yf44zy80c51n89skm1595kiy5pq38y2zsp32addqi",
@@ -300,6 +305,11 @@
             "rev": "a7b48c6a67760f600a84ed29bd0c9d5f63995284",
             "sha256": "0ah7axmwzk9ppwsha5nqxk93df7ggmcxa3japksby3g6l6lg8d5q",
             "url": "https://github.com/AkinoKaede/nur-packages"
+        },
+        "akshatagarwl": {
+            "rev": "41678f49b990ba46f3db04506f832ffdeb1bf37d",
+            "sha256": "1p4hynqqxnydg3ybc1yk0sqn6ifk9gq97s1jvnlpf0g7rv4dplwg",
+            "url": "https://github.com/akshatagarwl/nur-packages"
         },
         "alarsyo": {
             "rev": "ba7f6ff6d131bafdbe75908c47c4537a53b1b51e",
@@ -471,6 +481,11 @@
             "sha256": "15dc7wilmdaf24cd9kqbc2v1j5nw2bsla8q6k12chavq7xydcgrq",
             "url": "https://github.com/bartoostveen/nix-packages"
         },
+        "basalbit": {
+            "rev": "428fa6cf019e36a48e91d54449c0f6009cd45881",
+            "sha256": "1akdj5cb56200b9nzmi78scldmk3abbvafwkkdg52vkkq4yf0sii",
+            "url": "https://github.com/BasalBit/nix-rerune"
+        },
         "bb010g": {
             "rev": "8e18c6a685cab9d37f0b09c41b386e184739af54",
             "sha256": "0b2z3s3fxnx8xxnl5bm570z3vnrsmprb4bzqkfsa366g8dlihrwr",
@@ -505,6 +520,11 @@
             "rev": "fd366dcae9c6851b7c9172ab39b8bcf05d042f0f",
             "sha256": "04970wb4jifgkgmhbql7lb1pp7zy6s8wfpszw2gs9qxhg448qb4g",
             "url": "https://github.com/bendlas/nur-packages"
+        },
+        "benjmhart": {
+            "rev": "6fc06d53daab95a00a3247f8538cf77d0abdd85b",
+            "sha256": "0pyyfgbggrffb6swsrh6zi0g8czkfiir9x94gwchwpj8bjr1ag8d",
+            "url": "https://github.com/Benjmhart/nur-packages"
         },
         "berbiche": {
             "rev": "131bee026c049373ae7b9f78653e0ade609c239b",
@@ -593,8 +613,8 @@
             "url": "https://github.com/cawilliamson/nur-packages"
         },
         "ccicnce113424": {
-            "rev": "25e6d44ef704783df4fb4e052281758bd48f9543",
-            "sha256": "0fnpnfnz5jb9jllfh210rc17a70h9cxzsplc631x48g2s8s0mr5n",
+            "rev": "7cb4b9c94cbd3698d859fc252a219dfedaebe819",
+            "sha256": "140ny27i6d9zfrc0l5jds0vak9fzyaflq8nvyx49bhgv27ih6g5a",
             "url": "https://github.com/ccicnce113424/nix-packages"
         },
         "chagra": {
@@ -914,6 +934,11 @@
             "sha256": "10anrldcvc85sin52biiq7gcf128h9q0pqli8qvxw2m3wglbh6rs",
             "url": "https://github.com/dzoidbrg/dzoidberg-nur-packages"
         },
+        "eddocu": {
+            "rev": "503be010fcaf7b9ebfca4386380acb0cb49e7750",
+            "sha256": "0qh2jrf44wjcs9li4r846kqk7k0c1h5kx91is0ikpx8xrhfnysha",
+            "url": "https://github.com/yeargun/nur-packages"
+        },
         "edejong": {
             "rev": "217188af9b6edfcad28f34551f739ee82d44ed8f",
             "sha256": "1s84dgcipm9ci681g9fqhy6a80ixyx42cmsymsfl6xp3jl1kpkha",
@@ -963,6 +988,11 @@
             "rev": "f8db8babb8318da9c720859de42142217c952174",
             "sha256": "1lgyfnbd8vlk3gy3dxz43255k3q6xrnayccpipmkj25q0rmg65az",
             "url": "https://codeberg.org/epicrazzmatazz/nurpkgs"
+        },
+        "esmegayt": {
+            "rev": "cbd8655ab72a90df044bfb9caa9714bb128e3b6f",
+            "sha256": "0c32mpkdpid1yahys4lk49dykmgqxk7dfpmlqkc5551xjl18a5mx",
+            "url": "https://github.com/Esmegayt/nur-packages"
         },
         "ethancedwards8": {
             "rev": "0263960bdfc98e590db580f5a25f80f20b95160d",
@@ -1414,6 +1444,11 @@
             "sha256": "0zf5q8vs7whwhw057va0pfpv3qgvzrmlidfjny3k90qwb7v9n7ch",
             "url": "https://github.com/jetcookies/nur-packages"
         },
+        "jimmywang0417": {
+            "rev": "289850f9c3e777b0914a24591aaa736cc13ce6c9",
+            "sha256": "0n0g2mzl44cc7gmrh89kx3qycd1xi1qp7whvr0f1h26yfh0vhp4n",
+            "url": "https://github.com/JimmyWang0417/nur-packages"
+        },
         "jitterbug": {
             "rev": "d84fca6e6ab8fea8cb775a53c7aa7653dfa51844",
             "sha256": "000ylv5h2wwrnzl5r09zaagadrsdv5li98b3zf4qn203qnqd4dv3",
@@ -1458,6 +1493,11 @@
             "rev": "ae7b9380cd40cb367d1a1eded512b42c9730648b",
             "sha256": "1lbrrcl2rr6y7f0vm3xx8bx53cfz41a0mrh3n54bf3fwmhgnmx4j",
             "url": "https://github.com/jonhermansen/nur-packages"
+        },
+        "jonnydeates": {
+            "rev": "457e331ddb349223e1da0d891a66dc113fb55e9b",
+            "sha256": "0fswaibbwxb3yskqnmjwfg3vkp8fx7vh2m3j8k3mwyrlgwws6nwc",
+            "url": "https://github.com/JonnyDeates/nur-packages"
         },
         "jorsn": {
             "rev": "295b26bbd3b2c22b91511ed9d90ff428038795a1",
@@ -1575,6 +1615,11 @@
             "sha256": "1xx3frjiqy2pxdjl2fcn0k6g55zhn9n39mcky4rscvh6j6xn7as7",
             "submodules": true,
             "url": "https://github.com/kugland/nur-packages"
+        },
+        "laishulu": {
+            "rev": "2dd2899e74e8b53cc6b8152dfd7090b4ff9c591f",
+            "sha256": "0lmlivhz9nkhp1z3xvlldqfg472n1mg45v6j9sapc9z25hcsj6j7",
+            "url": "https://github.com/laishulu/nur-packages"
         },
         "lambdadog": {
             "rev": "222127489b9b2c89d68ca06e2f3c8f8bace0f65e",
@@ -1741,10 +1786,20 @@
             "sha256": "1djvyvx48m814yzkjn2d0vln6makyq08v044vm00jsk20w5sy75p",
             "url": "https://github.com/mattrobenolt/nixpkgs"
         },
+        "mavolin": {
+            "rev": "e9213d1c8ef6906b9013493600b3d341c01b2124",
+            "sha256": "1q4w3z5ix3lpbl1ppmzfbrh1x0hb98z3m4pcx000yhnf7c302ya7",
+            "url": "https://github.com/mavolin/nur-packages"
+        },
         "meain": {
             "rev": "e9cfa9c2146502011db561623d9dc323edfcd8f0",
             "sha256": "00q4jxb1yhkkp79bdy1llfm2wgpakf8fi3k9mfygfs7xa9wcl686",
             "url": "https://github.com/meain/nur-packages"
+        },
+        "meillaya": {
+            "rev": "e33765437eb88fab74c55dd1b56e6266be659c75",
+            "sha256": "0ac3pykxyqkmf01fn6r8yw6p4i004xv8kw0ppyl2g9ac6d98glfr",
+            "url": "https://github.com/meillaya/nur-packages"
         },
         "merrkry": {
             "rev": "d06892c221376992b7ff2102a2dbca57da07d763",
@@ -2337,7 +2392,7 @@
         "revue": {
             "rev": "16e8d5c619929c2efc25008de863271758238ac0",
             "sha256": "0rnrgnbimqqsxwzdxb250f265kcxfanyr8zpw9vl02jr1v2x63zn",
-            "url": "https://forgejo.cleangame.dev/thatrichan/nix-revue"
+            "url": "https://forgejo.cleangame.dev/cleangamedev/nix-revue"
         },
         "reward": {
             "rev": "fe1cd8d243e3ea7d51a9e356722410aa10c94563",
@@ -2593,6 +2648,11 @@
             "rev": "66d64acf2ff19633209c765b76884d9d61b2d33c",
             "sha256": "0q61y4ha5dg60vhzzdc3c1c69cxfh4sazbiia5kz7svrlk782ibg",
             "url": "https://github.com/splintah/nurpkgs"
+        },
+        "spot-go": {
+            "rev": "2c4fe64c8b4f5e11f940985454ae1eef0aa8d879",
+            "sha256": "1r3421cdfg38hrj4p4kfnxxz3xci5g5l5vglz2j4b7mwjyf0r7dg",
+            "url": "https://github.com/spot-go/nur-packages"
         },
         "srcres258": {
             "rev": "353731082f5eba511ee680dd5020c270072d2533",
