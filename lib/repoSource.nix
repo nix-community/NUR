@@ -32,7 +32,7 @@ if lib.pathExists localPath then
   localPath
 else if lib.hasPrefix "https://github.com" attr.url && !submodules then
   fetchzip {
-    url = "${attr.url}/archive/${revision.rev}.zip";
+    url = "${attr.url}/archive/${revision.rev}.tar.gz";
     inherit (revision) sha256;
   }
 else if (lib.hasPrefix "https://gitlab.com" attr.url || type == "gitlab") && !submodules then
