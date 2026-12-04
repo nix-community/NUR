@@ -521,6 +521,11 @@
             "sha256": "1bxrx977hm5qv4sxq7hjc0mzk24wvdb8502ri3nligvna25z6k30",
             "url": "https://github.com/BeiyanYunyi/NUR-Repo"
         },
+        "bencromwell": {
+            "rev": "07420d38b0165ce2ed8a605a037ebef47af779e3",
+            "sha256": "1z48jk6pbdwg5yffc3s0vldi4lh1sdjff8d35m50sj8caibi6qys",
+            "url": "https://github.com/bencromwell/nur-packages"
+        },
         "bendlas": {
             "rev": "fd366dcae9c6851b7c9172ab39b8bcf05d042f0f",
             "sha256": "04970wb4jifgkgmhbql7lb1pp7zy6s8wfpszw2gs9qxhg448qb4g",
@@ -1570,8 +1575,8 @@
             "url": "https://github.com/kinzoku-dev/nur-kinzoku"
         },
         "kira-bruneau": {
-            "rev": "fb33f5b927622b46d2de4d86c2d1c5217a2c6e6b",
-            "sha256": "0b7fsxf6a6d6if79jc0qs138rmxz3vy38hpczkgxrb8yx806qbhp",
+            "rev": "88ec60f557ab107db79285075302da250e74b73e",
+            "sha256": "0461cnwnj595hsk63yai6zw0r5bpd1m0xq61h8hr6jbrg4iwvdq9",
             "url": "https://gitlab.com/kira-bruneau/nur-packages"
         },
         "knightfemale": {
