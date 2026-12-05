@@ -135,6 +135,11 @@
             "sha256": "1zvhxrfnqqgz1ralxp6k0ilv9453jk91mg23b6v4f4ksl50yy15a",
             "url": "https://github.com/HeyImKyu/nur-packages"
         },
+        "Lhcfl": {
+            "rev": "6b3ee84ee2e8c9ef86bd955c809c84eebbee4645",
+            "sha256": "05nd3cc1q55b1lhpnh0vwfhzxc6591s4win00hfzr0zrw5q50w98",
+            "url": "https://github.com/Lhcfl/nur-packages"
+        },
         "LuisChDev": {
             "rev": "08e36a896c42c8e75e79a9013d3e8d50c171d617",
             "sha256": "0x03xfs7dmwphcqzb9r17svl4nagv3jhxibbx8hxs05z03kjmr1b",
@@ -1681,6 +1686,11 @@
             "sha256": "1wgrym6a1va3kbqcwpnzrf709pvgbb5vb1hsinvf0l6f8v2z456q",
             "url": "https://github.com/linyinfeng/nur-packages"
         },
+        "lithon0lne": {
+            "rev": "5a756167c3f1f2aa5a049203fff546d45969ff22",
+            "sha256": "082s6ii56k42lkfj2g2i67cpqkiai1sdpcpz52sxx3v070dhvryw",
+            "url": "https://codeberg.org/lithon0lne/nix-packages"
+        },
         "liyangau": {
             "rev": "26a460e0a6f8c9cdfa46d951842df9e8563c60be",
             "sha256": "1gdqybn2hv8jhm08wdav0330xpmkcrfszyyqvmh54dbn3sadkg80",
@@ -2064,8 +2074,8 @@
             "url": "https://github.com/nikolaizombie1/nur-packages"
         },
         "nikpkgs": {
-            "rev": "f15901e3fc71f399d92e2fcccb9813aab1d19f7b",
-            "sha256": "1y9gfj99fdrkn81z2aqmiw15n02bx7c1y5s25dwc0izbml2r1bsn",
+            "rev": "c68c58b624543dd40327b5be894614d38d359130",
+            "sha256": "00zwm1xxcb666068hkj41f9k1xdjvyqjs2pw9l4walmlbb51wkyq",
             "url": "https://github.com/nikp123/nur-packages"
         },
         "niky": {
