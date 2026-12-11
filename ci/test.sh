@@ -12,6 +12,7 @@ mypy nur
 black --check .
 # Linter
 ruff check .
+python3 -m unittest test_repo_source
 
 cd "${DIR}/.."
 nix run "${DIR}#" -- format-manifest
