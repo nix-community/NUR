@@ -106,6 +106,11 @@
                       homeModules
                       nixosModules
                       ;
+                    lib = mkOption {
+                      type = types.lazyAttrsOf types.raw;
+                      default = { };
+                      description = "Library functions published by the repo.";
+                    };
                     modules = {
                       darwin = darwinModules;
                       flake = flakeModules;
@@ -137,7 +142,7 @@
             description = ''
               Published repository metadata for NUR repos.
 
-              Each repo exposes typed `modules` and `overlays` attributes.
+              Each repo exposes typed `lib`, `modules` and `overlays` attributes.
             '';
           };
         };
@@ -170,6 +175,7 @@
                   homeModules
                   nixosModules
                   ;
+                lib = r.lib or { };
                 modules = {
                   darwin = darwinModules;
                   flake = flakeModules;

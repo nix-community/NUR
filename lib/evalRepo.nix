@@ -22,9 +22,13 @@ let
             - You're trying to use a [1mpackage[0m from that repository, but didn't pass a `pkgs` argument to the NUR import.
               In that case, refer to the installation instructions at https://github.com/nix-community/nur#installation on how to properly import NUR
 
-            - You're trying to use a [1mmodule[0m/[1moverlay[0m from that repository, but it didn't properly declare their module.
+            - You're trying to use a [1mmodule[0m/[1moverlay[0m/[1mlibrary[0m from that repository, but the repository needs `pkgs` to provide it.
               In that case, inform the maintainer of the repository: ${url}
         '';
+    # Not pkgs.lib, so that reading lib does not force pkgs. Forcing pkgs can
+    # cause infinite recursion in module evaluations where pkgs depends on the
+    # configuration (see ee65c7afd).
+    inherit lib;
   };
 
   expr = import src;
