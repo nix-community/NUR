@@ -123,8 +123,7 @@ class GitPrefetcher:
         cmd = ["nix-prefetch-git"]
         if self.repo.submodules:
             cmd += ["--fetch-submodules"]
-        if self.repo.branch:
-            cmd += ["--rev", f"refs/heads/{self.repo.branch}"]
+        cmd += ["--rev", ref]
         cmd += [self.repo.url.geturl()]
         proc = await asyncio.create_subprocess_exec(
             *cmd,
