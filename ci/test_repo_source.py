@@ -19,8 +19,7 @@ class RepoSourceTest(unittest.TestCase):
             store_path = subprocess.check_output(
                 ["nix-store", "--add", fixture], text=True
             ).strip()
-            (root / "default.nix").write_text(
-                """
+            (root / "default.nix").write_text("""
                 {}: let pkgs = import <nixpkgs> {}; in {
                   repo-sources = {
                     string = %s;
@@ -31,9 +30,7 @@ class RepoSourceTest(unittest.TestCase):
                     '';
                   };
                 }
-                """
-                % (json.dumps(store_path), json.dumps(store_path), uuid4().hex)
-            )
+                """ % (json.dumps(store_path), json.dumps(store_path), uuid4().hex))
             with patch.object(combine, "ROOT", root):
                 for name in ("string", "wrapped"):
                     with self.subTest(name=name):
