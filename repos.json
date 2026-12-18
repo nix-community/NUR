@@ -1328,6 +1328,11 @@
             "submodules": true,
             "url": "https://github.com/kreisys/nur-packages"
         },
+        "kris-taileer": {
+            "file": "packaging/nur/default.nix",
+            "github-contact": "Kris-Taileer",
+            "url": "https://github.com/Kris-Taileer/UNpaXer"
+        },
         "krishnans2006": {
             "github-contact": "krishnans2006",
             "url": "https://github.com/krishnans2006/nur-packages"
