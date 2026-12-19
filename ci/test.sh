@@ -1,5 +1,5 @@
 #!/usr/bin/env nix-shell
-#!nix-shell -p bash -i bash -p mypy -p black -p ruff -p nix -p python3Packages.aiohttp
+#!nix-shell -p bash -i bash -p mypy -p black -p ruff -p nix -p "python3.withPackages (ps: [ ps.aiohttp ps.aiodns ])"
 
 set -eux -o pipefail # Exit with nonzero exit code if anything fails
 
@@ -12,6 +12,7 @@ mypy nur
 black --check .
 # Linter
 ruff check .
+python3 -m unittest test_repo_source
 
 cd "${DIR}/.."
 nix run "${DIR}#" -- format-manifest

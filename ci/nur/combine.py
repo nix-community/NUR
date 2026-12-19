@@ -1,3 +1,4 @@
+import json
 import logging
 import os
 import shutil
@@ -26,6 +27,32 @@ def load_combined_repos(path: Path) -> Dict[str, Repo]:
 
 
 def repo_source(name: str) -> str:
+    expression = """
+      { root, name }:
+      let source = builtins.getAttr name (import (builtins.toPath root) {}).repo-sources;
+      in if builtins.isAttrs source && (source.type or null) == "derivation"
+         then null else toString source
+    """
+    result = subprocess.check_output(
+        [
+            "nix-instantiate",
+            "--eval",
+            "--strict",
+            "--json",
+            "--expr",
+            expression,
+            "--argstr",
+            "root",
+            str(ROOT),
+            "--argstr",
+            "name",
+            name,
+        ]
+    )
+    source = json.loads(result)
+    if source is not None:
+        return source
+
     cmd = ["nix-build", str(ROOT), "--no-out-link", "-A", f"repo-sources.{name}"]
     out = subprocess.check_output(cmd)
     return out.strip().decode("utf-8")
