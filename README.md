@@ -159,7 +159,7 @@ and it is recommended to check expressions before installing them.***
 
 ### Using a single package in a devshell
 
-This simple example demostrates how to add a single package from nur to a devshell defined in a flake.nix.
+This simple example demonstrates how to add a single package from nur to a devshell defined in a flake.nix.
 
 ```nix
 {
