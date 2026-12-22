@@ -606,13 +606,14 @@ self: super: {
 
 #### Providing library functions
 
-Put reusable nix functions that are intend for public use in the `lib` attribute:
+Put reusable nix functions that are intended for public use in the `lib` attribute.
+Take `lib` as an argument instead of reading it from `pkgs`:
 
 ```nix
-{ pkgs }:
-with pkgs.lib;
+{ pkgs, lib ? pkgs.lib }:
+with lib;
 {
-  lib = {
+  lib = rec {
     hexint = x: hexvals.${toLower x};
 
     hexvals = listToAttrs (imap (i: c: { name = c; value = i - 1; })
@@ -620,6 +621,10 @@ with pkgs.lib;
   };
 }
 ```
+
+The functions are then accessible as `nur.repos.<repo>.lib` in flakes.
+The flake evaluates repositories without `pkgs`, so this only works if the `lib` attribute does not read `pkgs`.
+The `lib` argument may come from a different nixpkgs version than `pkgs`.
 
 ## Overriding repositories
 
