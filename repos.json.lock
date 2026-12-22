@@ -70,6 +70,11 @@
             "sha256": "0pd91vygdmx2m587dazmsc0kjwf7x4dnn9v4s5v7k4b93p26qg07",
             "url": "https://github.com/Chiloute/nur-packages"
         },
+        "CuSO4Deposit": {
+            "rev": "cb5d03ac33b37a8d9065d1c45aea6beeb3f1df83",
+            "sha256": "1fw165b3arsjk7jc6n2h6nl0yhxj82c0k6k4gazbfz06r9fpdx1q",
+            "url": "https://github.com/CuSO4Deposit/nur"
+        },
         "DanNixon": {
             "rev": "09498fb582ad32eb13d00e5be16760cd60a49c71",
             "sha256": "0k0ql6az48nnjkaizrvl4mwq6zx6f0xp51v9yfkzz116mi6cy8h8",
@@ -2169,8 +2174,8 @@
             "url": "https://github.com/nooneknowspeter/nurpkgs"
         },
         "nosugarcoffee": {
-            "rev": "3e002ca55c693573b1541e45428c2d21468e10c1",
-            "sha256": "1mca9k3wl3mh35abdk6vziyi7480gxgpnw8yhr42yh85acrsf4zh",
+            "rev": "b531f9038a37e0c6bedcdacde5a8c7bb2ec0659b",
+            "sha256": "17qk4clbhjmvpmy5bbibs7d8z563g4vrqrqrypgz3pv3da8z07n8",
             "url": "https://github.com/NoSugarCoffee/nur-packages"
         },
         "nousefreak": {
