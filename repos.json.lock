@@ -2393,9 +2393,14 @@
             "sha256": "06liiv6dlmchxwafv94l161adhh011r5y3l6r0mqr6pm9l2ym4hv",
             "url": "https://github.com/qenya/nur-packages"
         },
+        "qrcode-ai": {
+            "rev": "0d4c3e2933512cf69704dac731e47c12eefda508",
+            "sha256": "1avbs421b1mdg613y9g32p1x27xzy7b5pwkb625y30klgp1dvjzn",
+            "url": "https://github.com/qrcode-ai-com/nix-packages"
+        },
         "qrzbing": {
-            "rev": "d036a115ddbdc43377d7d02552d26ae9ead4d1ed",
-            "sha256": "17hxr29bvhi67jx451z0dyz1cy4daqdd23rkpfi57jdgs25y3apj",
+            "rev": "1596cb2ed47af25f826fda9770fa96e346485b09",
+            "sha256": "11xh97l23fvq9np175gm41j02xa51fr0f7h95srnad2d23p1byys",
             "url": "https://github.com/qrzbing/nur-packages"
         },
         "quriosity": {
