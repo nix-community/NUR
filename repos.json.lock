@@ -221,8 +221,8 @@
             "url": "https://github.com/Sittymin/NUR"
         },
         "Skyb0rg007": {
-            "rev": "33182185d18c6b6a9322aac7e398448f1312cbec",
-            "sha256": "087jwwfrfk343jmsgh62la92j363xl61fmmsfmi0zn3za2qppzi8",
+            "rev": "d34542040ce727ca01a5b6fdcd2661b526f76ff1",
+            "sha256": "165bzir41hm5byvyjdxmbdsakkn7jw5kv5lpkm9jq2f78rqwd8ld",
             "url": "https://github.com/Skyb0rg007/packages"
         },
         "VZstless": {
@@ -446,6 +446,11 @@
             "sha256": "13s64yjljgacw80kgsxmjylpw39lvjaaakhlgp1gv31rija8j7g0",
             "url": "https://github.com/AtaraxiaSjel/nur"
         },
+        "attilaolah": {
+            "rev": "9fc0419851db16f0add90a353de21c37b83f58fad916a6c1f6c108b19d0fefb0",
+            "sha256": "0nvdpkixc8csv1gaz0j9awdv5phr2gnsgymqqwpg7v5pk5z7yqca",
+            "url": "https://github.com/attilaolah/nur-packages"
+        },
         "avrahambenaram": {
             "rev": "833a8bec12611ee244eb88a7843943b4be1eb526",
             "sha256": "1781gnwcahb5v4r9aysclr4qgba3w6ym23bbkqy61hzqsgjsjznk",
@@ -497,8 +502,8 @@
             "url": "https://github.com/balsoft/nur-packages"
         },
         "bandithedoge": {
-            "rev": "18280953d15c2ed8c326134ac566e0b8870f0b96",
-            "sha256": "0y0cz27zwm9v8phhc4vmvqrwklf73kalph600vk5sp8g5ifkf1zh",
+            "rev": "93efc730dc79c842191fec67a85ebe84f4bc6289",
+            "sha256": "1y710l3rcjmi7djys0hsb54ahfp85wpb2dzvxa8vc9b85aj51x3x",
             "url": "https://github.com/bandithedoge/nur-packages"
         },
         "bartoostveen": {
@@ -636,6 +641,11 @@
             "rev": "75e31a760c63692bf2a84efe7a3cd29ea9592cfd",
             "sha256": "1w36f3hm47bmhp3j7850axchydnk8zyk6hp8la2lhlpdyw7r9rmp",
             "url": "https://github.com/cameronyule/nurpkgs"
+        },
+        "carbium": {
+            "rev": "de6bdb69295eb3ed887d3958da9457f6a51db4f0",
+            "sha256": "0rk67r7k6q7iqpjnndcawa02mxh68aafsr30fiwa0crhmr23h616",
+            "url": "https://github.com/carbium-sh/nur-packages"
         },
         "cawilliamson": {
             "rev": "bc906b61071b66aaa3b65bed8814e5ed7da9e52e",
@@ -995,8 +1005,8 @@
             "url": "https://github.com/EHfive/flakes"
         },
         "elzorrorebelde": {
-            "rev": "bb9086f84891e9f15842463dd071de2b3f2d141b",
-            "sha256": "00w3y8k4p3x6zpi8xx2bxqq3ad2k9c288h89masz8nllhd3nxs5i",
+            "rev": "b7d155644668b4fd00fd45a28a551df0c82ed564",
+            "sha256": "01xgn7kxcclrap9pdhbiay2gx95c9fka0pbnk8dxdd1w2hqx62hp",
             "url": "https://oak.radicle.garden/z3YkDws5EsBLkbzbbrjzrzB775AJX.git"
         },
         "emiller88": {
@@ -1095,8 +1105,8 @@
             "url": "https://github.com/fooker/nur-packages"
         },
         "foolnotion": {
-            "rev": "899a1a3011f2f45c5ab2ff750c428c595b16a9a2",
-            "sha256": "0mjkcdamc0pchq6frnl5h9xjaq61xm6x6bih7zbhxi6m3a32h77h",
+            "rev": "49a451b8f0fedef9d7726cfbe5221978228317af",
+            "sha256": "0zbww5flf9g20gdj91szdasc1f8l7c6xkbb32w4kihhz3cpccdqb",
             "url": "https://github.com/foolnotion/nur-pkg"
         },
         "foresense": {
@@ -2344,8 +2354,8 @@
             "url": "https://git.sr.ht/~priegger/nur-packages"
         },
         "prince213": {
-            "rev": "6e28ed997fa702e65cb47aa31f7f86c516523fb2",
-            "sha256": "0g5yx8pd3qgk857ichj0pqwkdy10nz02wa3snc2l510dihk77gs5",
+            "rev": "c308aba6eb1ec4cbf12efe90943e03e80e29e442",
+            "sha256": "1mrnfgn2s47ggv4r18z32djsyzllb4dzgc3zmzg6i28yjjm87cmz",
             "url": "https://github.com/Prince213/nix-packages"
         },
         "progsyn": {
@@ -2945,6 +2955,11 @@
             "rev": "d65d01c56ba2efbbf4137e67684b6e8e5b651785",
             "sha256": "0mkmncci53fzbnc9gg00wmk3ldpfvc9rfish40axijwzmj4svf87",
             "url": "https://gitlab.com/vdemeester/home"
+        },
+        "verdictan": {
+            "rev": "79226394496df5283c33f8e7730863e26066c13b",
+            "sha256": "1y0iv885pjh0pllrgqrg5i72kvv65k7pcgrs70i74j3bkn80l6sy",
+            "url": "https://github.com/verdictan/nur-packages"
         },
         "vieb-nix": {
             "rev": "74df78509434f3894064b50d5d8895f97901cc64",
